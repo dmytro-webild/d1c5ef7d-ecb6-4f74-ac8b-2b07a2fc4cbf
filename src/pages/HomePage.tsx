@@ -6,6 +6,7 @@ import FeaturesRevealCardsBento from '@/components/sections/features/FeaturesRev
 import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricsIconCards from '@/components/sections/metrics/MetricsIconCards';
 import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
+import FooterBrand from '@/components/sections/footer/FooterBrand';
 import { Clock, ShieldCheck, Zap } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
@@ -32,24 +33,9 @@ export default function HomePage() {
             title="Comprehensive Engineering Solutions"
             description="Tailored maintenance and utility support for regulated industries."
             features={[
-              {
-                title: "Utility Systems",                description: "High-efficiency utility management, monitoring, and corrective maintenance for pharma & biotech.",                bentoComponent: "media-stack",                mediaItems: [
-                  { imageSrc: "http://img.b2bpic.net/free-photo/african-american-technician-analyzing-energy-consumption-software-solar-factory_482257-125789.jpg" },
-                  { imageSrc: "http://img.b2bpic.net/free-photo/staff-members-photovoltaics-factory-reviewing-system-logs_482257-117827.jpg" },
-                  { imageSrc: "http://img.b2bpic.net/free-photo/happy-black-manual-worker-engineer-handshaking-while-greeting-industrial-building_637285-4118.jpg" }
-                ]
-              },
-              {
-                title: "Instrument Support",                description: "Precision calibration, documentation, and troubleshooting to ensure GMP/GDP compliance.",                bentoComponent: "animated-bar-chart"
-              },
-              {
-                title: "Reliability Planning",                description: "Data-driven maintenance strategies that prevent unplanned downtime.",                bentoComponent: "checklist-timeline",                heading: "Reliability Cycle",                subheading: "Standardized steps to success.",                checklistItems: [
-                  { label: "Assessment", detail: "Condition monitoring" },
-                  { label: "Execute", detail: "Certified repairs" },
-                  { label: "Validate", detail: "GMP/GDP assurance" }
-                ],
-                completedLabel: "Validated"
-              }
+              { title: "Utility Systems", description: "High-efficiency utility management, monitoring, and corrective maintenance for pharma & biotech.", bentoComponent: "media-stack", mediaItems: [{ imageSrc: "http://img.b2bpic.net/free-photo/african-american-technician-analyzing-energy-consumption-software-solar-factory_482257-125789.jpg" }, { imageSrc: "http://img.b2bpic.net/free-photo/staff-members-photovoltaics-factory-reviewing-system-logs_482257-117827.jpg" }, { imageSrc: "http://img.b2bpic.net/free-photo/happy-black-manual-worker-engineer-handshaking-while-greeting-industrial-building_637285-4118.jpg" }] },
+              { title: "Instrument Support", description: "Precision calibration, documentation, and troubleshooting to ensure GMP/GDP compliance.", bentoComponent: "animated-bar-chart" },
+              { title: "Reliability Planning", description: "Data-driven maintenance strategies that prevent unplanned downtime.", bentoComponent: "checklist-timeline", heading: "Reliability Cycle", subheading: "Standardized steps to success.", checklistItems: [{ label: "Assessment", detail: "Condition monitoring" }, { label: "Execute", detail: "Certified repairs" }, { label: "Validate", detail: "GMP/GDP assurance" }], completedLabel: "Validated" }
             ]}
             textAnimation="slide-up"
           />
@@ -142,6 +128,17 @@ export default function HomePage() {
             primaryButton={{ text: "Contact Our Team", href: "mailto:info@bjsengineering.com" }}
             secondaryButton={{ text: "Call Us", href: "tel:+6500000000" }}
             textAnimation="slide-up"
+          />
+        </SectionErrorBoundary>
+      </div>
+      <div id="footer" data-section="footer" data-webild-component="FooterBrand" data-webild-component-path="@/components/sections/footer/FooterBrand">
+        <SectionErrorBoundary name="footer">
+          <FooterBrand
+            brand="BJS Engineering & Consulting"
+            columns={[
+              { items: [{ label: "Services", href: "#services" }, { label: "Reliability", href: "#expertise" }, { label: "Support", href: "tel:+6500000000" }] },
+              { items: [{ label: "About Us", href: "#" }, { label: "Case Studies", href: "#cases" }, { label: "Contact", href: "#contact" }] }
+            ]}
           />
         </SectionErrorBoundary>
       </div>
