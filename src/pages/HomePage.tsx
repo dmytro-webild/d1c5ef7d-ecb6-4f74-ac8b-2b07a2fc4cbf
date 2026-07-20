@@ -6,7 +6,6 @@ import FeaturesRevealCardsBento from '@/components/sections/features/FeaturesRev
 import HeroSplit from '@/components/sections/hero/HeroSplit';
 import MetricsIconCards from '@/components/sections/metrics/MetricsIconCards';
 import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
-import FooterBrand from '@/components/sections/footer/FooterBrand';
 import { Clock, ShieldCheck, Zap } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
@@ -128,17 +127,6 @@ export default function HomePage() {
             primaryButton={{ text: "Contact Our Team", href: "mailto:info@bjsengineering.com" }}
             secondaryButton={{ text: "Call Us", href: "tel:+6500000000" }}
             textAnimation="slide-up"
-          />
-        </SectionErrorBoundary>
-      </div>
-      <div id="footer" data-section="footer" data-webild-component="FooterBrand" data-webild-component-path="@/components/sections/footer/FooterBrand">
-        <SectionErrorBoundary name="footer">
-          <FooterBrand
-            brand="BJS Engineering & Consulting"
-            columns={[
-              { items: [{ label: "Services", href: "#services" }, { label: "Reliability", href: "#expertise" }, { label: "Support", href: "tel:+6500000000" }] },
-              { items: [{ label: "About Us", href: "#" }, { label: "Case Studies", href: "#cases" }, { label: "Contact", href: "#contact" }] }
-            ]}
           />
         </SectionErrorBoundary>
       </div>
