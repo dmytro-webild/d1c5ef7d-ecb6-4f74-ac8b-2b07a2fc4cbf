@@ -12,7 +12,7 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 export default function HomePage() {
   return (
     <>
-      <div id="hero" data-section="hero">
+      <div id="hero" data-section="hero" data-webild-component="HeroSplit" data-webild-component-path="@/components/sections/hero/HeroSplit">
         <SectionErrorBoundary name="hero">
           <HeroSplit
             tag="Engineering Excellence"
@@ -25,7 +25,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="services" data-section="services">
+      <div id="services" data-section="services" data-webild-component="FeaturesBento" data-webild-component-path="@/components/sections/features/FeaturesBento">
         <SectionErrorBoundary name="services">
           <FeaturesBento
             tag="Our Expertise"
@@ -55,7 +55,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="expertise" data-section="expertise">
+      <div id="expertise" data-section="expertise" data-webild-component="FeaturesRevealCardsBento" data-webild-component-path="@/components/sections/features/FeaturesRevealCardsBento">
         <SectionErrorBoundary name="expertise">
           <FeaturesRevealCardsBento
             tag="Technical Capabilities"
@@ -74,7 +74,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="metrics" data-section="metrics">
+      <div id="metrics" data-section="metrics" data-webild-component="MetricsIconCards" data-webild-component-path="@/components/sections/metrics/MetricsIconCards">
         <SectionErrorBoundary name="metrics">
           <MetricsIconCards
             tag="Our Impact"
@@ -89,7 +89,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="cases" data-section="cases">
+      <div id="cases" data-section="cases" data-webild-component="AboutMediaOverlay" data-webild-component-path="@/components/sections/about/AboutMediaOverlay">
         <SectionErrorBoundary name="cases">
           <AboutMediaOverlay
             tag="Case Study"
@@ -101,7 +101,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="testimonials" data-section="testimonials">
+      <div id="testimonials" data-section="testimonials" data-webild-component="TestimonialMarqueeCards" data-webild-component-path="@/components/sections/testimonial/TestimonialMarqueeCards">
         <SectionErrorBoundary name="testimonials">
           <TestimonialMarqueeCards
             tag="Trust & Credibility"
@@ -118,7 +118,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="faq" data-section="faq">
+      <div id="faq" data-section="faq" data-webild-component="FaqSplitMedia" data-webild-component-path="@/components/sections/faq/FaqSplitMedia">
         <SectionErrorBoundary name="faq">
           <FaqSplitMedia
             tag="Common Questions"
@@ -134,7 +134,7 @@ export default function HomePage() {
           />
         </SectionErrorBoundary>
       </div>
-      <div id="contact" data-section="contact">
+      <div id="contact" data-section="contact" data-webild-component="ContactCta" data-webild-component-path="@/components/sections/contact/ContactCta">
         <SectionErrorBoundary name="contact">
           <ContactCta
             tag="Get in Touch"
