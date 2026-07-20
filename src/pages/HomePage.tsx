@@ -67,9 +67,9 @@ export default function HomePage() {
             title="Proven Performance Results"
             description="Quantifiable improvements for facility managers."
             metrics={[
-              { icon: "Zap", title: "Unplanned Downtime Reduction", value: "40%" },
-              { icon: "ShieldCheck", title: "GMP Audit Compliance Rate", value: "100%" },
-              { icon: "Clock", title: "24/7 Response Readiness", value: "30m" }
+              { icon: Zap, title: "Unplanned Downtime Reduction", value: "40%" },
+              { icon: ShieldCheck, title: "GMP Audit Compliance Rate", value: "100%" },
+              { icon: Clock, title: "24/7 Response Readiness", value: "30m" }
             ]}
             textAnimation="slide-up"
           />
