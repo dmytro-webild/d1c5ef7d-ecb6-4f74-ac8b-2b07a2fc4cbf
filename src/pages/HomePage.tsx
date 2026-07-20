@@ -26,7 +26,7 @@ export default function HomePage() {
         text: "24/7 Support",
         href: "tel:+6500000000",
       }}
-      imageSrc="http://img.b2bpic.net/free-photo/photovoltaics-factory-expert-inspecting-solar-plant-machinery-pc_482257-120518.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/photovoltaics-factory-expert-inspecting-solar-plant-machinery-pc_482257-120518.jpg?_wi=1"
       textAnimation="slide-up"
     />
     </SectionErrorBoundary>
@@ -54,14 +54,14 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/happy-black-manual-worker-engineer-handshaking-while-greeting-industrial-building_637285-4118.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/photovoltaics-factory-expert-inspecting-solar-plant-machinery-pc_482257-120518.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/photovoltaics-factory-expert-inspecting-solar-plant-machinery-pc_482257-120518.jpg?_wi=2",
           imageAlt: "utility systems maintenance",
         },
         {
           title: "Instrument Support",
           description: "Precision calibration, documentation, and troubleshooting to ensure GMP/GDP compliance.",
           bentoComponent: "animated-bar-chart",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-pills-with-paper-holder-pen_176474-1819.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-pills-with-paper-holder-pen_176474-1819.jpg?_wi=1",
           imageAlt: "utility systems maintenance",
         },
         {
@@ -85,7 +85,7 @@ export default function HomePage() {
             },
           ],
           completedLabel: "Validated",
-          imageSrc: "http://img.b2bpic.net/free-photo/solar-power-technician-monitors-control-panels-industrial-plan_482257-125955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/solar-power-technician-monitors-control-panels-industrial-plan_482257-125955.jpg?_wi=1",
           imageAlt: "utility systems maintenance",
         },
       ]}
@@ -105,13 +105,13 @@ export default function HomePage() {
           title: "GMP/GDP Compliance",
           description: "End-to-end support with full audit readiness.",
           href: "#",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-pills-with-paper-holder-pen_176474-1819.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/top-view-pills-with-paper-holder-pen_176474-1819.jpg?_wi=2",
         },
         {
           title: "Operational Uptime",
           description: "Minimizing risks through predictive maintenance.",
           href: "#",
-          imageSrc: "http://img.b2bpic.net/free-photo/solar-power-technician-monitors-control-panels-industrial-plan_482257-125955.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/solar-power-technician-monitors-control-panels-industrial-plan_482257-125955.jpg?_wi=2",
         },
         {
           title: "Emergency Support",
