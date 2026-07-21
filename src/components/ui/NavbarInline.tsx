@@ -22,7 +22,7 @@ const NavbarInline = ({ logo, logoImageSrc, navItems, ctaButton }: NavbarInlineP
       <div className="flex items-center justify-between p-2 xl:p-3 2xl:p-4 rounded backdrop-blur-sm card">
         <a href="/" className="pl-2 text-xl font-medium text-foreground flex items-center gap-2">
           {logoImageSrc ? (
-            <img src={logoImageSrc} alt={logo} className="h-10 w-auto object-contain invert mix-blend-screen" />
+            <img src={logoImageSrc} alt={logo} className="h-10 w-auto object-contain" />
           ) : (
             logo
           )}
