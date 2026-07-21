@@ -35,8 +35,8 @@ export default function Layout() {
             {
               title: "Services",
               items: [
-                { label: "Services", href: "#services" },
-                { label: "Reliability", href: "#expertise" },
+                { label: "Services", href: "/#services" },
+                { label: "Reliability", href: "/#expertise" },
                 { label: "Support", href: "tel:+6500000000" }
               ]
             },
@@ -44,8 +44,8 @@ export default function Layout() {
               title: "Company",
               items: [
                 { label: "About Us", href: "#" },
-                { label: "Case Studies", href: "#cases" },
-                { label: "Contact", href: "#contact" }
+                { label: "Case Studies", href: "/#cases" },
+                { label: "Contact", href: "/contact" }
               ]
             }
           ]}
