@@ -30,7 +30,7 @@ export default function Layout() {
       <SectionErrorBoundary name="footer">
         <FooterSimple
           // @ts-ignore
-          brand={<img src="https://storage.googleapis.com/webild/users/user_3GgND5PRU1EFn9MSLxVW68DLLVv/uploaded-1784605453219-guadftb4.jpg" alt="BJS Engineering & Consulting" className="h-12 w-auto object-contain bg-white p-2 rounded" />}
+          brand={<img src="https://storage.googleapis.com/webild/users/user_3GgND5PRU1EFn9MSLxVW68DLLVv/uploaded-1784605453219-guadftb4.jpg" alt="BJS Engineering & Consulting" className="h-32 w-auto object-contain bg-white p-4 rounded" />}
           columns={[
             {
               title: "Services",
