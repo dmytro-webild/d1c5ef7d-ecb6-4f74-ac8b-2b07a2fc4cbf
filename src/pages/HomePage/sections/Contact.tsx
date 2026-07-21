@@ -10,12 +10,12 @@ export default function ContactSection(): React.JSX.Element {
     <div id="contact" data-section="contact" data-webild-component="ContactCta" data-webild-component-path="@/components/sections/contact/ContactCta">
             <SectionErrorBoundary name="contact">
               <ContactCta
-                tag="Get in Touch"
-                text="Ready to enhance your facility's reliability? Let’s partner for engineering excellence."
-                primaryButton={{ text: "Contact Our Team", href: "mailto:info@bjsengineering.com" }}
-                secondaryButton={{ text: "Call Us", href: "tel:+6500000000" }}
-                textAnimation="slide-up"
-              />
+        tag="Get in Touch"
+        text="Ready to enhance your facility's reliability? Let’s partner for engineering excellence."
+        primaryButton={{"href":"/contact","text":"Contact Our Team"}}
+        secondaryButton={{ text: "Call Us", href: "tel:+6500000000" }}
+        textAnimation="slide-up"
+      />
             </SectionErrorBoundary>
           </div>
   );
