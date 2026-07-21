@@ -9,7 +9,6 @@ import HeroSection from './HomePage/sections/Hero';
 import ServicesSection from './HomePage/sections/Services';
 import ExpertiseSection from './HomePage/sections/Expertise';
 import MetricsSection from './HomePage/sections/Metrics';
-import TestimonialsSection from './HomePage/sections/Testimonials';
 import FaqSection from './HomePage/sections/Faq';
 import ContactSection from './HomePage/sections/Contact';
 
@@ -20,7 +19,6 @@ export default function HomePage(): React.JSX.Element {
       <ServicesSection />
       <ExpertiseSection />
       <MetricsSection />
-      <TestimonialsSection />
       <FaqSection />
       <ContactSection />
     </>
