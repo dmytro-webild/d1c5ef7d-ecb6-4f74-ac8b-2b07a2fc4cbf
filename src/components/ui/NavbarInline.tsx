@@ -8,7 +8,11 @@ interface NavbarInlineProps {
 }
 
 const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string, onClose?: () => void) => {
-  if (href.startsWith("#")) {
+  if (href.startsWith("/#") && window.location.pathname === "/") {
+    e.preventDefault();
+    const element = document.getElementById(href.slice(2));
+    element?.scrollIntoView({ behavior: "smooth", block: "start" });
+  } else if (href.startsWith("#")) {
     e.preventDefault();
     const element = document.getElementById(href.slice(1));
     element?.scrollIntoView({ behavior: "smooth", block: "start" });
