@@ -41,7 +41,7 @@ const MetricsInline = () => (
         </div>
 
         <TextAnimation
-          text={"Proven Performance Results"}
+          text={"Our Optimal Results"}
           variant={"slide-up"}
           gradientText={true}
           tag="h2"
