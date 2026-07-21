@@ -19,6 +19,7 @@ export default function Layout() {
       <SectionErrorBoundary name="navbar">
         <NavbarInline
           logo="BJS Engineering"
+          logoImageSrc="https://storage.googleapis.com/webild/users/user_3GgND5PRU1EFn9MSLxVW68DLLVv/uploaded-1784605453219-guadftb4.jpg"
           ctaButton={{ text: "Get Support", href: "#contact" }}
           navItems={navItems}
         />
