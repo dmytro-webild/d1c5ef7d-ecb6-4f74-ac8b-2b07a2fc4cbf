@@ -66,9 +66,14 @@ const FooterSimple = ({
           </div>
         </div>
 
-        <div className="flex items-center justify-between pt-8 border-t border-primary-cta-text/20">
-          <span className="text-sm opacity-50">{copyright}</span>
-          <div className="flex items-center gap-3">
+        <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-primary-cta-text/20 gap-4">
+          <div className="flex-1 flex justify-start">
+            <span className="text-sm opacity-50">{copyright}</span>
+          </div>
+          <div className="flex-1 flex justify-center">
+            <span className="text-sm opacity-50">Website by Kyrn Marketing</span>
+          </div>
+          <div className="flex-1 flex items-center justify-end gap-3">
             {links.map((link) => (
               <FooterBottomLink key={link.label} label={link.label} href={link.href} onClick={link.onClick} />
             ))}
