@@ -1,4 +1,4 @@
-import FooterBrand from '@/components/sections/footer/FooterBrand';
+import FooterSimple from '@/components/sections/footer/FooterSimple';
 import NavbarInline from '@/components/ui/NavbarInline';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
@@ -27,10 +27,11 @@ export default function Layout() {
         <Outlet />
       </main>
       <SectionErrorBoundary name="footer">
-        <FooterBrand
+        <FooterSimple
           brand="BJS Engineering & Consulting"
           columns={[
             {
+              title: "Services",
               items: [
                 { label: "Services", href: "#services" },
                 { label: "Reliability", href: "#expertise" },
@@ -38,14 +39,19 @@ export default function Layout() {
               ]
             },
             {
+              title: "Company",
               items: [
                 { label: "About Us", href: "#" },
                 { label: "Case Studies", href: "#cases" },
                 { label: "Contact", href: "#contact" }
               ]
             }
-          ]
-          }
+          ]}
+          copyright="© 2024 BJS Engineering & Consulting. All rights reserved."
+          links={[
+            { label: "Privacy Policy", href: "#" },
+            { label: "Terms of Service", href: "#" }
+          ]}
         />
       </SectionErrorBoundary>
     </StyleProvider>
