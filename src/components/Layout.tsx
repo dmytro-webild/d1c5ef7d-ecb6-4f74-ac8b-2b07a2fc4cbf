@@ -44,6 +44,7 @@ export default function Layout() {
               title: "Company",
               items: [
                 { label: "About Us", href: "#" },
+                { label: "Case Studies", href: "/#cases" },
                 { label: "Contact", href: "/contact" }
               ]
             }
