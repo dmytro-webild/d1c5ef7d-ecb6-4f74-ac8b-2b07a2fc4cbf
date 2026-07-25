@@ -71,7 +71,7 @@ const FooterSimple = ({
             <span className="text-sm opacity-50">{copyright}</span>
           </div>
           <div className="flex-1 flex justify-center">
-            <span className="text-sm opacity-50">Website by Kyrn Marketing</span>
+            <span className="text-[19px] text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-yellow-500 to-violet-500" style={{ backgroundImage: 'linear-gradient(to right, red, orange, yellow, green, blue, violet)' }}>Website by Kyrn Marketing</span>
           </div>
           <div className="flex-1 flex items-center justify-end gap-3">
             {links.map((link) => (
