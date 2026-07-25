@@ -52,7 +52,7 @@ export default function Layout() {
           copyright="© 2026 BJS Engineering & Consulting. All rights reserved."
           links={[
             { label: "Privacy Policy", href: "#" },
-            { label: "Terms of Service", href: "#" }
+            { label: "Terms of Service", href: "/terms-of-service" }
           ]}
         />
       </SectionErrorBoundary>
