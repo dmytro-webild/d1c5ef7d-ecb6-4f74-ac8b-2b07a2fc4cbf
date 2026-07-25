@@ -51,7 +51,7 @@ const FooterSimple = ({
   return (
     <footer data-section="footer" aria-label="Site footer" className="w-full py-15 mt-20 primary-button text-primary-cta-text">
       <div className="w-content-width mx-auto">
-        <div className="flex flex-col md:flex-row gap-10 md:gap-0 justify-between items-start mb-10">
+        <div className="flex flex-col md:flex-row gap-10 md:gap-0 justify-between items-start">
           <h2 className="text-4xl font-semibold">{brand}</h2>
 
           <div className="w-full md:w-fit flex flex-wrap gap-y-10 md:gap-12">
@@ -66,7 +66,7 @@ const FooterSimple = ({
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row items-center justify-between pt-8 border-t border-primary-cta-text/20 gap-4">
+        <div className="flex flex-col md:flex-row items-center justify-between pt-8 pb-8 gap-4">
           <div className="flex-1 flex justify-start">
             <span className="text-sm opacity-50">{copyright}</span>
           </div>
