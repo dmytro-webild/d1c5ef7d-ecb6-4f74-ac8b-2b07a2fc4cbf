@@ -11,6 +11,8 @@ export default function Layout() {
     { name: "Expertise", href: "/#expertise" },
     { name: "Case Studies", href: "/#cases" },
     { name: "Contact", href: "/contact" },
+    { name: "Terms Of Service", href: "/terms-of-service" },
+
   ];
 
   return (
