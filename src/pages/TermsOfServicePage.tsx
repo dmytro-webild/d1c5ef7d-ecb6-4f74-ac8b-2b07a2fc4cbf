@@ -1,13 +1,16 @@
-import PolicyContent from "@/components/sections/legal/PolicyContent";
+// AUTO-GENERATED shell by per-section-migrate.
+// Section bodies live in the sibling sections/ folder (one file per section).
+// Edit those section files directly. Non-block content (wrappers,
+// non-inlinable sections) is preserved inline; extracted section blocks
+// become component refs.
 
-export default function TermsOfServicePage() {
+import React from 'react';
+import PolicyContentSection from './TermsOfServicePage/sections/PolicyContent';
+
+export default function TermsOfServicePage(): React.JSX.Element {
   return (
-    <>
-      <div data-webild-section="PolicyContent"><PolicyContent
-        title="Terms of Service"
-        subtitle="Legal agreements governing the use of BJS Engineering services and platforms."
-        sections={[{"heading":"Terms of Service","content":[{"type":"paragraph","text":"[Placeholder Textbox: Please insert your official Terms of Service legal copy here.]"}]}]}
-      /></div>
+<>
+      <PolicyContentSection />
     </>
   );
 }
