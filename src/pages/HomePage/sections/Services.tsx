@@ -7,7 +7,7 @@ import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
 export default function ServicesSection(): React.JSX.Element {
   return (
-    <div id="services" data-section="services" data-webild-component="FeaturesBento" data-webild-component-path="@/components/sections/features/FeaturesBento">
+    <div id="services" className="hidden md:block" data-section="services" data-webild-component="FeaturesBento" data-webild-component-path="@/components/sections/features/FeaturesBento">
             <SectionErrorBoundary name="services">
               <FeaturesBento
                 tag="Our Expertise"
