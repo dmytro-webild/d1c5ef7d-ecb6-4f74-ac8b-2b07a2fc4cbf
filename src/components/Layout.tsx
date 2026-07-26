@@ -51,7 +51,7 @@ export default function Layout() {
           ]}
           copyright="© 2026 BJS Engineering & Consulting PTE LTD. All rights reserved."
           links={[
-            { label: "Terms of Service", href: "/terms-of-service" }
+            { label: "Terms of Service and Privacy", href: "/terms-of-service" }
           ]}
         />
       </SectionErrorBoundary>
