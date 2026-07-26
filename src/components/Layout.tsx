@@ -19,7 +19,7 @@ export default function Layout() {
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
-          logo="BJS Engineering"
+          logo="BJS Engineering and Consulting"
           logoImageSrc="https://storage.googleapis.com/webild/users/user_3GgND5PRU1EFn9MSLxVW68DLLVv/uploaded-1784605453219-guadftb4.jpg"
           ctaButton={{ text: "Get Support", href: "#contact" }}
           navItems={navItems}
