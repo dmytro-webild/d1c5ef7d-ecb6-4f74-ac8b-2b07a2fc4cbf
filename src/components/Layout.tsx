@@ -1,5 +1,5 @@
 import FooterSimple from '@/components/sections/footer/FooterSimple';
-import NavbarInline from '@/components/ui/NavbarInline';
+import NavbarFloatingLogo from '@/components/ui/NavbarFloatingLogo';
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 import SiteBackgroundSlot from "@/components/ui/SiteBackgroundSlot";
 import { Outlet } from 'react-router-dom';
@@ -18,7 +18,7 @@ export default function Layout() {
     <StyleProvider buttonVariant="bubble" siteBackground="gridDots" heroBackground="gradientBars">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
-        <NavbarInline
+        <NavbarFloatingLogo
           logo="BJS Engineering"
           logoImageSrc="https://storage.googleapis.com/webild/users/user_3GgND5PRU1EFn9MSLxVW68DLLVv/uploaded-1784605453219-guadftb4.jpg"
           ctaButton={{ text: "Get Support", href: "#contact" }}
