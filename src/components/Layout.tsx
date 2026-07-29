@@ -10,8 +10,7 @@ export default function Layout() {
     { name: "About Us", href: "/#services" },
     { name: "Contact", href: "/contact" },
     { name: "Services", href: "/services" },
-
-
+    { name: "Privacy", href: "/terms-of-service" },
   ];
 
   return (
