@@ -9,6 +9,8 @@ export default function Layout() {
   const navItems = [
     { name: "About Us", href: "/#services" },
     { name: "Contact", href: "/contact" },
+    { name: "Services", href: "/services" },
+
 
   ];
 
