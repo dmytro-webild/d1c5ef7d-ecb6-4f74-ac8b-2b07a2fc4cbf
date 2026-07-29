@@ -4,6 +4,7 @@ import HomePage from './pages/HomePage';
 
 import ContactPage from "@/pages/ContactPage";
 import TermsOfServicePage from "@/pages/TermsOfServicePage";
+import ServicesPage from "@/pages/ServicesPage";
 export default function App() {
   return (
     <Routes>
@@ -11,6 +12,7 @@ export default function App() {
         <Route path="/" element={<HomePage />} />
         <Route path="/contact" element={<ContactPage />} />
         <Route path="/terms-of-service" element={<TermsOfServicePage />} />
+        <Route path="/services" element={<ServicesPage />} />
       </Route>
     </Routes>
   );
