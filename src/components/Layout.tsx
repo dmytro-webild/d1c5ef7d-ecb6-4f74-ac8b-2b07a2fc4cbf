@@ -8,8 +8,8 @@ import { StyleProvider } from "@/components/ui/StyleProvider";
 export default function Layout() {
   const navItems = [
     { name: "About Us", href: "/#services" },
-    { name: "Contact", href: "/contact" },
     { name: "Services", href: "/services" },
+    { name: "Contact", href: "/contact" },
     { name: "Privacy", href: "/terms-of-service" },
   ];
 
