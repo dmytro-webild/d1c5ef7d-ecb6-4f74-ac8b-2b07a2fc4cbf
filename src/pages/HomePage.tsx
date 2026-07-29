@@ -6,7 +6,7 @@
 
 import React from 'react';
 import HeroSection from './HomePage/sections/Hero';
-import Our CompanySection from './HomePage/sections/Our Company';
+import ServicesSection from './HomePage/sections/Services';
 import ExpertiseSection from './HomePage/sections/Expertise';
 import MetricsSection from './HomePage/sections/Metrics';
 import FaqSection from './HomePage/sections/Faq';
@@ -16,7 +16,7 @@ export default function HomePage(): React.JSX.Element {
   return (
 <>
       <HeroSection />
-      <Our CompanySection />
+      <ServicesSection />
       <ExpertiseSection />
       <MetricsSection />
       <FaqSection />
