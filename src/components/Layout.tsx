@@ -14,7 +14,7 @@ export default function Layout() {
   ];
 
   return (
-    <StyleProvider buttonVariant="bubble" siteBackground="gridDots" heroBackground="gradientBars">
+    <StyleProvider buttonVariant="default" siteBackground="gridDots" heroBackground="gradientBars">
       <SiteBackgroundSlot />
       <SectionErrorBoundary name="navbar">
         <NavbarFloatingLogo
