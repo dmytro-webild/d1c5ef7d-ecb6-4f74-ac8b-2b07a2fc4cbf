@@ -132,7 +132,7 @@ const ContactSplitFormInline = () => {
                   <Mail className="w-8 h-8 text-primary-cta shrink-0" />
                   <div>
                     <p className="text-sm text-accent">Email</p>
-                    <p className="font-medium text-foreground">engg.bjs@gmail.com</p>
+                    <p className="font-medium text-foreground break-all">engg.bjs@gmail.com</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-4 p-4 card rounded bg-background/50 border border-border">
