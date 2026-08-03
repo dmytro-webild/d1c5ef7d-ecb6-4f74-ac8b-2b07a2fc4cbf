@@ -2,14 +2,14 @@ import { useState, useEffect } from "react";
 import { cls } from "@/lib/utils";
 
 const BARS = [
-  { height: 100, hoverHeight: 40 },
-  { height: 84, hoverHeight: 100 },
-  { height: 62, hoverHeight: 75 },
-  { height: 90, hoverHeight: 50 },
-  { height: 70, hoverHeight: 90 },
-  { height: 50, hoverHeight: 60 },
-  { height: 75, hoverHeight: 85 },
-  { height: 80, hoverHeight: 70 },
+  { height: 20, hoverHeight: 30 },
+  { height: 30, hoverHeight: 45 },
+  { height: 45, hoverHeight: 60 },
+  { height: 55, hoverHeight: 70 },
+  { height: 65, hoverHeight: 85 },
+  { height: 75, hoverHeight: 90 },
+  { height: 85, hoverHeight: 95 },
+  { height: 100, hoverHeight: 100 },
 ];
 
 const AnimatedBarChart = () => {
